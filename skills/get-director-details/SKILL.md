@@ -1,6 +1,6 @@
 ---
 name: get-director-details
-description: "description: "Retrieve the current and historical officers of a known company — directors, board members, partners and other officers, with roles, appointment dates, and (where the registry publishes them) resignation dates. Use when the user asks 'who are the directors of X', 'who runs X', 'who is on the board of X', 'list officers of X', or 'who resigned from X'. Requires a known company_id; if the user only gave a name, run find-company first."
+description: "Retrieve the current and historical officers of a known company — directors, board members, partners and other officers, with roles, appointment dates, and (where the registry publishes them) resignation dates. Use when the user asks 'who are the directors of X', 'who runs X', 'who is on the board of X', 'list officers of X', or 'who resigned from X'. Requires a known company_id; if the user only gave a name, run find-company first."
 license: Apache-2.0
 compatibility: Requires the OpenRegistry MCP server (https://openregistry.sophymarine.com/mcp)
 metadata:
