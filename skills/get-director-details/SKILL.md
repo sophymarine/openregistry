@@ -51,6 +51,6 @@ Who runs Tesla Limited (GB 03058989)? Include resigned directors.
 ## Edge cases
 
 - **GDPR masking**: some EU jurisdictions mask DoB / nationality / address — surface honestly, do not infer.
-- **Corporate officers**: keyed by the corporate's own company_id, not a personal officer_id.
+- **Corporate officers**: identified by the corporate's own company_id, not a personal officer_id.
 - **501**: not all jurisdictions publish officer rosters publicly. Report the gap, don't substitute.
 - **Stable IDs vary**: some registries use synthetic per-record indices; do not assume officer_id is the same across two companies.
