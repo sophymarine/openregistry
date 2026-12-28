@@ -11,6 +11,8 @@
   "homepage": "https://openregistry.sophymarine.com",
   "repository": "https://github.com/sophymarine/openregistry",
   "license": "CC-BY-4.0",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.sophymarine.com/privacy",
   "keywords": [
     "company-data",
     "company-registry",

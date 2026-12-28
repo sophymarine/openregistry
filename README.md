@@ -237,11 +237,11 @@ This repository is a Claude plugin: it bundles the OpenRegistry connector with f
 
 | Skill | What it does |
 |---|---|
-| [**company-profile**](./skills/company-profile/SKILL.md) | Finds a company in its country's registry and builds a sourced profile: status, ID, address, incorporation date, officers and owners |
-| [**company-directors**](./skills/company-directors/SKILL.md) | A company's directors and other officers, current and former, with appointment and resignation dates |
-| [**company-accounts**](./skills/company-accounts/SKILL.md) | A company's annual accounts on file, newest first, with links to the documents |
-| [**ownership-structure**](./skills/ownership-structure/SKILL.md) | Shareholders and beneficial owners, kept apart, and company owners traced across countries |
-| [**due-diligence-report**](./skills/due-diligence-report/SKILL.md) | A due diligence or KYC report from registry data, with red flags and their evidence |
+| [**company-profile**](./plugin/skills/company-profile/SKILL.md) | Finds a company in its country's registry and builds a sourced profile: status, ID, address, incorporation date, officers and owners |
+| [**company-directors**](./plugin/skills/company-directors/SKILL.md) | A company's directors and other officers, current and former, with appointment and resignation dates |
+| [**company-accounts**](./plugin/skills/company-accounts/SKILL.md) | A company's annual accounts on file, newest first, with links to the documents |
+| [**ownership-structure**](./plugin/skills/ownership-structure/SKILL.md) | Shareholders and beneficial owners, kept apart, and company owners traced across countries |
+| [**due-diligence-report**](./plugin/skills/due-diligence-report/SKILL.md) | A due diligence or KYC report from registry data, with red flags and their evidence |
 
 ## Connect
 
