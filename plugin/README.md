@@ -8,7 +8,7 @@ This plugin bundles the OpenRegistry connector with five skills. The connector g
 
 | Part | What it does |
 |---|---|
-| OpenRegistry connector | Connects Claude to OpenRegistry's live registry data |
+| OpenRegistry connector | Connects Claude to OpenRegistry connector |
 | `company-profile` | Finds a company in its country's registry and builds a sourced profile: status, ID, address, incorporation date, officers and owners |
 | `company-directors` | A company's directors and other officers, current and former, with appointment and resignation dates |
 | `company-accounts` | A company's annual accounts on file, newest first, with links to the documents |
