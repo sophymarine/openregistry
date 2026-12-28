@@ -9,7 +9,7 @@ Build a profile of one company from its official government registry, using the 
 
 ## Before you start
 
-- If the OpenRegistry tools (such as `search_companies`) aren't available, tell the user to connect the OpenRegistry connector on this plugin's page, then stop.
+- If the OpenRegistry tools (such as `search_companies`) aren't available, tell the user to add the OpenRegistry connector, then stop.
 - You need the country. If the user didn't say it and it isn't clear from the request, ask. Search one country at a time. Use the multi-country `jurisdictions` option of `search_companies` only when the user wants several countries; the user may be asked to confirm it.
 
 ## Steps

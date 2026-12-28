@@ -2,7 +2,7 @@
   "name": "openregistry",
   "displayName": "OpenRegistry",
   "version": "4.0.0",
-  "description": "Research companies, owners, directors and accounts from 90+ official government company registries, with every fact traced to its registry. Bundles the OpenRegistry connector and five research skills.",
+  "description": "Research companies, owners, directors and accounts from 90+ official government company registries, with every fact traced to its registry. Five research skills; add the OpenRegistry connector to use them.",
   "author": {
     "name": "Sophymarine",
     "email": "contact@sophymarine.com",
@@ -13,12 +13,6 @@
   "license": "CC-BY-4.0",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.sophymarine.com/privacy",
-  "mcpServers": {
-    "openregistry": {
-      "type": "http",
-      "url": "https://openregistry.sophymarine.com/mcp"
-    }
-  },
   "keywords": [
     "company-data",
     "company-registry",
