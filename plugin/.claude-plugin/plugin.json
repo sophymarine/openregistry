@@ -2,7 +2,7 @@
   "name": "openregistry",
   "displayName": "OpenRegistry",
   "version": "4.0.0",
-  "description": "Research companies, owners, directors and accounts from 90+ official government company registries, with every fact traced to its registry. Five research skills; add the OpenRegistry connector to use them.",
+  "description": "OpenRegistry provides live and raw company profile, directors, shareholders, financials and filings directly from official government registries in 90+ jurisdictions.",
   "author": {
     "name": "Sophymarine LLC",
     "email": "contact@sophymarine.com",
