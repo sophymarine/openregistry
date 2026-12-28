@@ -2,11 +2,11 @@
 
 ## Copyright
 
-The documentation in this repository (README, SKILL files, llms-install.md, and other prose content) is © 2026 Sophymarine and licensed under the Apache License 2.0. See [`LICENSE`](./LICENSE) for the full license text.
+The documentation in this repository (README, SKILL files, llms-install.md, and other prose content) is © 2026 Sophymarine and licensed under the Creative Commons Attribution 4.0 International License (CC-BY-4.0). See [`LICENSE`](./LICENSE) for the full license text.
 
 ## Trademarks
 
-"OpenRegistry" and "Sophymarine" are trademarks of Sophymarine. The Apache License 2.0 does not grant permission to use the marks, logos, or product identity in a way that suggests endorsement by or affiliation with Sophymarine. Contact contact@sophymarine.com for trademark or partnership inquiries.
+"OpenRegistry" and "Sophymarine" are trademarks of Sophymarine. The CC-BY-4.0 license applies to the prose documentation only; it does not grant permission to use the marks, logos, or product identity in a way that suggests endorsement by or affiliation with Sophymarine. Contact contact@sophymarine.com for trademark or partnership inquiries.
 
 ## The OpenRegistry service
 

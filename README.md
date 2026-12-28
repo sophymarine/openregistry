@@ -6,7 +6,7 @@
 [![PulseMCP](https://img.shields.io/badge/PulseMCP-openregistry-7C3AED?style=flat&logoColor=white)](https://www.pulsemcp.com/servers/sophymarine-openregistry)
 [![Smithery](https://img.shields.io/badge/Smithery-openregistry-FF6B35?style=flat&logoColor=white)](https://smithery.ai/servers/sophymarine/openregistry)
 [![Follow @sophymarine on X](https://img.shields.io/badge/Follow%20%40sophymarine-000000?style=flat&logo=x&logoColor=white)](https://x.com/sophymarine)
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-D22128.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Real-time direct access to unmodified data and raw filings of 90+ official government registries via MCP.
 
@@ -463,7 +463,7 @@ Tagged releases live on the [GitHub Releases](https://github.com/sophymarine/ope
 
 ## License
 
-Documentation, skills, and brand assets in this repository are released under the [Apache License 2.0](./LICENSE). The hosted MCP service implementation is **not** open-source and is operated under separate commercial terms.
+Documentation, skills, and brand assets in this repository are released under [CC-BY-4.0](./LICENSE) — you may share and adapt the material for any purpose with attribution. The hosted MCP service implementation is **not** open-source and is operated under separate commercial terms.
 
 See [NOTICE.md](./NOTICE.md) for third-party attribution.
 
@@ -471,4 +471,4 @@ See [NOTICE.md](./NOTICE.md) for third-party attribution.
 
 **OpenRegistry is a platform by [Sophymarine](https://sophymarine.com).**
 
-© 2026 Sophymarine. OpenRegistry and Sophymarine are trademarks of Sophymarine. Documentation in this repository is published under the Apache License 2.0.
+© 2026 Sophymarine. OpenRegistry and Sophymarine are trademarks of Sophymarine. Documentation in this repository is published under CC-BY-4.0.
