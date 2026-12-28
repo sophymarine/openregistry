@@ -8,7 +8,7 @@ This plugin bundles the OpenRegistry connector with five skills. The connector g
 
 | Part | What it does |
 |---|---|
-| OpenRegistry connector | Connects Claude to `https://openregistry.sophymarine.com/mcp` |
+| OpenRegistry connector | Connects Claude to OpenRegistry's live registry data |
 | `company-profile` | Finds a company in its country's registry and builds a sourced profile: status, ID, address, incorporation date, officers and owners |
 | `company-directors` | A company's directors and other officers, current and former, with appointment and resignation dates |
 | `company-accounts` | A company's annual accounts on file, newest first, with links to the documents |
@@ -27,7 +27,7 @@ Ask in plain words. For example:
 - "Who ultimately owns this company? Trace its owners."
 - "Do a due diligence report on this company in Poland."
 
-Claude picks the matching skill. You can also choose one yourself: type `/` in claude.ai, or `/openregistry:company-profile` in Claude Code and Cowork.
+Claude picks the matching skill. You can also choose one yourself from the skills menu in the message box.
 
 ## Data and privacy
 
