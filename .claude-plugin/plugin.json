@@ -1,7 +1,8 @@
 {
   "name": "openregistry",
-  "version": "1.0.0",
-  "description": "Live, government-identical company data from 80+ national registries. Cross-border UBO chain walker. A platform by Sophymarine.",
+  "displayName": "OpenRegistry",
+  "version": "2.0.0",
+  "description": "Research companies, owners, directors and accounts from 90+ official government company registries, with every fact traced to its registry. Bundles the OpenRegistry connector and five research skills.",
   "author": {
     "name": "Sophymarine",
     "email": "contact@sophymarine.com",
@@ -12,23 +13,13 @@
   "license": "CC-BY-4.0",
   "keywords": [
     "company-data",
+    "company-registry",
     "kyc",
     "aml",
     "due-diligence",
     "ubo",
     "beneficial-ownership",
-    "compliance",
-    "mcp",
-    "cross-border",
-    "government-data",
-    "companies-house",
-    "opendart",
-    "handelsregister",
-    "cima",
-    "rne",
-    "xbrl",
-    "shell-company",
-    "pep-screening",
-    "sophymarine"
+    "directors",
+    "annual-accounts"
   ]
 }
