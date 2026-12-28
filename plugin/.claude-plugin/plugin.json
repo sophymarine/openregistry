@@ -13,6 +13,12 @@
   "license": "CC-BY-4.0",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.sophymarine.com/privacy",
+  "mcpServers": {
+    "openregistry": {
+      "type": "http",
+      "url": "https://openregistry.sophymarine.com/mcp"
+    }
+  },
   "keywords": [
     "company-data",
     "company-registry",

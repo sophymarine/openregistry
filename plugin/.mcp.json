@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "openregistry": {
-      "type": "http",
-      "url": "https://openregistry.sophymarine.com/mcp"
-    }
-  }
-}
