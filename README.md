@@ -8,9 +8,9 @@
 [![Follow @sophymarine on X](https://img.shields.io/badge/Follow%20%40sophymarine-000000?style=flat&logo=x&logoColor=white)](https://x.com/sophymarine)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-D22128.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 
-Real-time direct access to unmodified data and raw filings of about 80+ official government registries via MCP.
+Real-time direct access to unmodified data and raw filings of 90+ official government registries via MCP.
 
-Tools: search companies, get profiles, officers, shareholders, charges, filings, and financial-statement documents.
+Tools: search companies, get profiles, officers, shareholders, filings, and financial-statement documents.
 
 Covers UK Companies House, Ireland CRO, France RNE, Spain BORME, Italy InfoCamere, Norway Brreg, Poland KRS, Netherlands KVK, Belgium KBO, Switzerland Zefix, Finland, Czechia, Korea, Taiwan, New Zealand, Cayman Island, Australia, Canada and a lot more.
 
@@ -26,7 +26,7 @@ Free tier; paid keys for higher quota and depth.
 
 **We return the registry's own response — unmodified.** Every field name, every status value, every raw filing byte (XHTML iXBRL / PDF / XBRL) is preserved exactly as the government's system emits it. The identifiers and jurisdiction routing let you reconstruct the government URL for any record. No aggregator markup. No field renames. No document re-rendering. No AI reinterpretation. No stale cache.
 
-**Chain queries across borders in a single prompt** — a UK Ltd → its Luxembourg SARL → its Cayman LP → the Jersey trust → the individual beneficiary, all in one conversation. Walk ownership structures through 80+ jurisdictions to unmask the real person behind any company.
+**Chain queries across borders in a single prompt** — a UK Ltd → its Luxembourg SARL → its Cayman LP → the Jersey trust → the individual beneficiary, all in one conversation. Walk ownership structures through 90+ jurisdictions to unmask the real person behind any company.
 
 Hosted endpoint: **`https://openregistry.sophymarine.com/mcp`**
 
@@ -41,18 +41,18 @@ A platform by [Sophymarine](https://sophymarine.com).
 | **3. Unmodified + source-linked** | Every field name, every status code, every raw filing byte returned verbatim. The registry's own identifiers are preserved so any response traces back to the government record. Enterprise tier adds pre-synthesised `source_url` / `registry_url` / `data_license` fields. |
 | **4. Zero-stale** | No cache layer we control can ever go stale. You see an update the moment the government records it. Contrast with commercial data providers that serve 6-24 hour-old snapshots. |
 | **5. Stable** | Production-grade reliability, running on Cloudflare Workers' global edge + a warm pool of per-jurisdiction workers for stateful registries. |
-| **6. Cross-border** | Chain queries across 80+ registries in a single prompt. Walk UK Ltd → LU SARL → KY LP → individual without leaving the conversation. |
+| **6. Cross-border** | Chain queries across 90+ registries in a single prompt. Walk UK Ltd → LU SARL → KY LP → individual without leaving the conversation. |
 
 ## How OpenRegistry differs
 
 |  | OpenRegistry | OpenCorporates | Companies House API direct | Bureau van Dijk Orbis |
 |---|:---:|:---:|:---:|:---:|
-| Coverage | **80+ national registries** | ~140, mostly aggregated from upstream sources | UK only | ~430M companies, aggregated |
+| Coverage | **90+ national registries** | ~140, mostly aggregated from upstream sources | UK only | ~430M companies, aggregated |
 | Data freshness | **Live** — every call hits upstream | Scrape-and-cache (hours–days lag) | Live | 7-day to quarterly refresh |
 | Field shape | **Verbatim upstream payload** + unified envelope | Normalised to OC's own schema | Per-registry CH schema | BvD's own schema |
 | Source identifier preserved | **Yes** — registry URL reconstructable from response | OC ID is primary; mapping back is lossy | Native | BvD ID is primary |
 | Filing PDFs / iXBRL bytes | **Returned raw** | Metadata only; full bytes paywalled | Native | Paywalled |
-| Cross-border chain walking | **One MCP prompt, ≤80+ jurisdictions** | Manual ID-stitching across countries | Out of scope (UK only) | Limited to BvD-mastered entities |
+| Cross-border chain walking | **One MCP prompt, 90+ jurisdictions** | Manual ID-stitching across countries | Out of scope (UK only) | Limited to BvD-mastered entities |
 | Authentication | **OAuth 2.1 + DCR** | API key (signup required) | API key (signup required) | Per-seat license, **$30k–$50k+/yr** |
 | Made for AI agents | **MCP-native, JSON-RPC over Streamable HTTP** | REST; no MCP wrapper | REST; no MCP wrapper | REST; no MCP wrapper |
 
@@ -233,26 +233,15 @@ A reference back-off implementation is published in every framework integration 
 
 ## Ready-to-use skills
 
-We publish 10 professional Claude Agent Skills for the most common OpenRegistry workflows. Drop them into your Claude Code project's `.claude/skills/` directory or into any Claude-compatible agent — invoke by intent.
+This repository is a Claude plugin: it bundles the OpenRegistry connector with five skills that teach Claude how to research companies with it.
 
-| # | Skill | Outcome in one prompt |
-|---|---|---|
-| 1 | [**KYC & Cross-Border Due Diligence**](./skills/kyc-cross-border-due-diligence/SKILL.md) | Full statutory dossier: profile + directors + UBO + shareholders + charges + latest accounts |
-| **2 ⭐** | [**Cross-Border UBO Chain Walker**](./skills/ubo-cross-border-chain-walker/SKILL.md) | **Walk the ownership chain across jurisdictions until you reach the real individual** |
-| 3 | [**Director Search & PEP Screening**](./skills/director-search-pep-screening/SKILL.md) | Every company a person has run + co-director network |
-| 4 | [**Live Company Accounts & XBRL Financials**](./skills/live-company-accounts-xbrl/SKILL.md) | Latest statutory accounts as machine-readable XBRL / iXBRL / PDF + key figures |
-| 5 | [**Corporate Filing Monitor & Event Alert**](./skills/corporate-filing-monitor/SKILL.md) | Material filings in a window, categorised and flagged |
-| 6 | [**Global Company Name Availability Check**](./skills/global-company-name-availability/SKILL.md) | Is a name free to register across 10+ countries? |
-| 7 | [**Industry & Competitor Company Search**](./skills/industry-competitor-search/SKILL.md) | Every company in a sector across N jurisdictions, ranked + enriched |
-| 8 | [**Shell Company Detector**](./skills/shell-company-detector/SKILL.md) | Flag 1-director + no-accounts + overseas-office shells (AML signal) |
-| 9 | [**Phoenix Company Radar**](./skills/phoenix-company-radar/SKILL.md) | Detect dissolved-then-reborn fraud patterns (same director, same address) |
-| 10 | [**Sector Gatekeeper List**](./skills/sector-gatekeeper-list/SKILL.md) | Every CIMA / FCA / BaFin / FSS-licensed regulated entity |
-
-See [`skills/README.md`](./skills/README.md) for the skillpack overview.
-
-### Same 10 workflows, also as MCP prompts
-
-Every skill above is also served by the MCP server as a named **prompt** — so any MCP-compatible client (Claude Desktop, Cursor, Cline, Goose, Zed, …) shows them in its prompt picker without installing skill files. Call `prompts/list` to discover them, `prompts/get` to invoke. Same names: `kyc_cross_border_due_diligence`, `ubo_cross_border_chain_walker`, `director_search_pep_screening`, `live_company_accounts_xbrl`, `corporate_filing_monitor`, `global_company_name_availability`, `industry_competitor_search`, `shell_company_detector`, `phoenix_company_radar`, `sector_gatekeeper_list`.
+| Skill | What it does |
+|---|---|
+| [**company-profile**](./skills/company-profile/SKILL.md) | Finds a company in its country's registry and builds a sourced profile: status, ID, address, incorporation date, officers and owners |
+| [**company-directors**](./skills/company-directors/SKILL.md) | A company's directors and other officers, current and former, with appointment and resignation dates |
+| [**company-accounts**](./skills/company-accounts/SKILL.md) | A company's annual accounts on file, newest first, with links to the documents |
+| [**ownership-structure**](./skills/ownership-structure/SKILL.md) | Shareholders and beneficial owners, kept apart, and company owners traced across countries |
+| [**due-diligence-report**](./skills/due-diligence-report/SKILL.md) | A due diligence or KYC report from registry data, with red flags and their evidence |
 
 ## Connect
 
@@ -439,7 +428,7 @@ Enterprise tier pre-synthesises `source_url` / `registry_url` / `registry_name` 
 ## Security and compliance
 
 - **Auth**: OAuth 2.1 + PKCE, passwordless email magic links, RFC 7591 Dynamic Client Registration. No pre-shared API keys.
-- **Privacy**: OpenRegistry proxies official public-registry data.
+- **Privacy**: OpenRegistry provides live company info directly from official gov registries.
 - **Rate limits**: per-user for authenticated traffic, per-IP for anonymous — plus a per-jurisdiction upstream-protection cap shared across all users, to keep OpenRegistry a good citizen with the registries we depend on.
 
 ## Support
@@ -462,20 +451,19 @@ Participation in this project is governed by our [Code of Conduct](./CODE_OF_CON
 
 Issues and pull requests are welcome for:
 
-- Bridge bugs (`server.mjs`)
 - Documentation improvements (README, llms-install.md, GEMINI.md)
-- Skill / prompt refinements (`skills/`, `commands/`, `.claude-plugin/`)
-- Brand assets and metadata (`brand/`, `glama.json`, `.mcp.json`, `gemini-extension.json`)
+- Skill refinements (`skills/`, `.claude-plugin/`)
+- Brand assets and metadata (brand/, `glama.json`, `.mcp.json`, `gemini-extension.json`)
 
 The OpenRegistry service implementation (jurisdiction adapters, MCP server, billing, auth) is closed-source and not accepted via PR. For tool / behavior requests against the hosted service, open an issue describing the use case.
 
 ## Changelog
 
-Tagged releases live on the [GitHub Releases](https://github.com/sophymarine/openregistry/releases) page. Versions follow [SemVer](https://semver.org/) — patch for fixes, minor for additive changes, major for breaking changes to the bridge protocol or tool surface contract.
+Tagged releases live on the [GitHub Releases](https://github.com/sophymarine/openregistry/releases) page. Versions follow [SemVer](https://semver.org/) — patch for fixes, minor for additive changes, major for breaking changes to the tool surface contract.
 
 ## License
 
-Documentation, skills, and brand assets in this repository are released under [CC-BY-4.0](./LICENSE) — you may share and adapt the material for any purpose with attribution. The `openregistry` stdio bridge (`server.mjs`) is also released under CC-BY-4.0 for consistency. The hosted MCP service implementation is **not** open-source and is operated under separate commercial terms; see the [Tiers](#tiers) section.
+Documentation, skills, and brand assets in this repository are released under the [Apache License 2.0](./LICENSE). The hosted MCP service implementation is **not** open-source and is operated under separate commercial terms.
 
 See [NOTICE.md](./NOTICE.md) for third-party attribution.
 
@@ -483,4 +471,4 @@ See [NOTICE.md](./NOTICE.md) for third-party attribution.
 
 **OpenRegistry is a platform by [Sophymarine](https://sophymarine.com).**
 
-© 2026 Sophymarine. OpenRegistry and Sophymarine are trademarks of Sophymarine. Documentation in this repository is published under CC-BY-4.0.
+© 2026 Sophymarine. OpenRegistry and Sophymarine are trademarks of Sophymarine. Documentation in this repository is published under the Apache License 2.0.

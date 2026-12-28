@@ -1,6 +1,6 @@
 # OpenRegistry — LLM install instructions
 
-This file is read by LLM-driven MCP installers (e.g. [Cline](0)) to configure the OpenRegistry server automatically.
+This file is read by LLM-driven MCP installers (e.g. Cline) to configure the OpenRegistry server automatically.
 
 OpenRegistry is a **remote hosted MCP server** — there is no local package to install, no binary to download, no API key to obtain. The only action required is to add the server URL to the client's MCP configuration.
 
@@ -10,7 +10,7 @@ OpenRegistry is a **remote hosted MCP server** — there is no local package to 
 {
   "mcpServers": {
     "openregistry": {
-      "url": "1",
+      "url": "https://openregistry.sophymarine.com/mcp",
       "transport": "streamable-http"
     }
   }

@@ -15,7 +15,7 @@ billing, OAuth) PRs are not accepted - open an issue instead.
 - [ ] Skill or per-country workflow (`skills/...`)
 - [ ] Slash command (`commands/...`)
 - [ ] Client manifest (`.claude-plugin/`, `.mcp.json`, `gemini-extension.json`, `glama.json`)
-- [ ] Brand asset (`brand/...`) — discussed in an issue first
+- [ ] Brand asset (brand/...) — discussed in an issue first
 - [ ] Governance (`SECURITY.md` / `CODE_OF_CONDUCT.md` / `CONTRIBUTING.md` / `LICENSE`)
 - [ ] Repository config (`.github/`)
 

@@ -14,7 +14,7 @@ skills, and brand assets that point at the hosted MCP service at
 | `skills/` | Claude Skills templates (10 cross-country + 27 per-country workflows) | ✅ Yes — prompt refinements, new skills, corrections |
 | `commands/` | Claude Code slash-command templates | ✅ Yes |
 | `.claude-plugin/`, `.mcp.json`, `gemini-extension.json`, `glama.json` | Client-side manifest files | ✅ Yes — keep aligned with hosted service surface |
-| `brand/` | Logo and demo assets | ⚠️ Discuss in an issue first — brand consistency is curated |
+| brand/ | Logo and demo assets | ⚠️ Discuss in an issue first — brand consistency is curated |
 | `LICENSE`, `NOTICE.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md` | Project governance | ✅ Yes — typo fixes, policy clarifications |
 
 ## What this repository does NOT contain

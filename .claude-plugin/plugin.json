@@ -1,7 +1,7 @@
 {
   "name": "openregistry",
   "displayName": "OpenRegistry",
-  "version": "2.0.0",
+  "version": "4.0.0",
   "description": "Research companies, owners, directors and accounts from 90+ official government company registries, with every fact traced to its registry. Bundles the OpenRegistry connector and five research skills.",
   "author": {
     "name": "Sophymarine",
@@ -10,7 +10,7 @@
   },
   "homepage": "https://openregistry.sophymarine.com",
   "repository": "https://github.com/sophymarine/openregistry",
-  "license": "CC-BY-4.0",
+  "license": "Apache-2.0",
   "keywords": [
     "company-data",
     "company-registry",
